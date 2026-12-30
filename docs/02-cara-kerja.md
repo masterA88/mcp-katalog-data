@@ -71,7 +71,7 @@ Izin membuka data tidak pernah diberikan lewat obrolan. Jika bisa, siapa pun yan
 
 ## Data contohnya
 
-Rencananya kita memakai [Harborline-0](https://huggingface.co/datasets/assayscores/harborline-0), data buatan tentang sebuah perusahaan distributor yang tidak pernah ada. Isinya 12 tabel, antara lain pelanggan, produk, faktur, dan stok, dengan nama kolom berbahasa Inggris. Tabelnya disimpan dalam format khusus yang tidak bisa dibuka langsung di Excel atau di halaman itu. Karena itu, salinan yang bisa dibuka di Excel disiapkan sebelum minggu ke-1 ([sumber 37](08-sumber.md)).
+Rencananya kita memakai [Harborline-0](https://huggingface.co/datasets/assayscores/harborline-0), data buatan tentang sebuah perusahaan distributor yang tidak pernah ada. Isinya 12 tabel, antara lain pelanggan, produk, faktur, dan stok, dengan nama kolom berbahasa Inggris. Tabelnya disimpan dalam format khusus yang tidak bisa dibuka langsung di Google Sheets, Excel, atau halaman itu. Karena itu, salinan untuk Google Sheets dan Excel disiapkan sebelum minggu ke-1 ([sumber 37](08-sumber.md)).
 
 Contoh retur dan kode `R2` di dokumen ini hanya karangan untuk menjelaskan cara kerjanya.
 

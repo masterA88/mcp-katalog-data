@@ -12,7 +12,7 @@ Kamu belajar cara asisten AI bekerja dengan data dan cara menulis penjelasan yan
 
 ### Apakah harus membayar?
 
-Tidak ada layanan berbayar di rencana ini. Aplikasi AI yang dipakai punya jatah gratis yang terbatas, dan cukup atau tidaknya baru diukur di minggu pertama.
+Tidak. Semua alat wajibnya gratis dan tidak meminta kartu pembayaran. Jatah AI gratisnya terbatas. Jika habis, pengujiannya menunggu, dan tidak ada tagihan yang muncul. Rinciannya ada di [Biaya](09-biaya.md).
 
 ### Cukup dengan HP, atau harus laptop?
 

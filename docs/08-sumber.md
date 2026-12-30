@@ -2,7 +2,7 @@
 
 [Kembali ke halaman depan](../README.md)
 
-Dokumen ini untuk pembaca yang ingin memeriksa asal sebuah angka atau aturan. Nomor sumber di dokumen lain menunjuk ke daftar ini. Halaman-halaman ini dibaca pada 30 Desember 2026, kecuali nomor 27 yang dibaca pada 22 Desember 2026. Sebagian besar berbahasa Inggris. Halaman tentang paket gratis dan pengaturan aplikasi sering berubah, jadi periksa lagi sebelum minggu pertama.
+Dokumen ini untuk pembaca yang ingin memeriksa asal sebuah angka atau aturan. Nomor sumber di dokumen lain menunjuk ke daftar ini. Halaman-halaman ini dibaca pada 30 Desember 2026, kecuali nomor 27 yang dibaca pada 22 Desember 2026 dan nomor 46 sampai 54 yang dibaca pada 31 Desember 2026. Sebagian besar berbahasa Inggris. Halaman tentang paket gratis dan pengaturan aplikasi sering berubah, jadi periksa lagi sebelum minggu pertama.
 
 ## Aturan dan standar
 
@@ -71,6 +71,20 @@ Sebagian besar berupa *preprint*, yaitu naskah penelitian yang belum tentu sudah
 | 39 | [BPS, WebAPI](https://webapi.bps.go.id/developer/) | Syarat memakai data BPS |
 | 45 | NVD, [CVE-2026-61788](https://nvd.nist.gov/vuln/detail/CVE-2026-61788) dan [CVE-2026-147691](https://nvd.nist.gov/vuln/detail/CVE-2026-147691) | Pengaturan hanya baca di DBHub pernah bisa dilewati |
 
+## Harga dan lisensi
+
+| No. | Sumber | Dipakai untuk |
+|---|---|---|
+| 46 | [GitHub, GitHub's plans](https://docs.github.com/en/get-started/learning-about-github/githubs-plans) | Yang gratis di repositori terbuka, dan yang berbayar di repositori tertutup |
+| 47 | GitHub: [Choosing the runner for a job](https://docs.github.com/en/actions/how-tos/write-workflows/choose-where-workflows-run/choose-the-runner-for-a-job) dan [GitHub Actions billing](https://docs.github.com/en/billing/concepts/product-billing/github-actions) | Mesin uji standar gratis di repositori terbuka, dan mesin yang lebih besar ditagih |
+| 48 | [VS Code, FAQ](https://code.visualstudio.com/docs/supporting/faq) | VS Code gratis |
+| 49 | [GitHub, Copilot plans and pricing](https://github.com/features/copilot/plans) | Paket gratis tanpa kartu pembayaran dan tanpa pembelian kredit tambahan |
+| 50 | Lisensi [SDK MCP](https://github.com/modelcontextprotocol/python-sdk/blob/main/LICENSE), [DuckDB](https://github.com/duckdb/duckdb/blob/main/LICENSE), [Inspector](https://github.com/modelcontextprotocol/inspector/blob/main/LICENSE), [uv](https://github.com/astral-sh/uv/blob/main/LICENSE-MIT), dan [Python](https://docs.python.org/3/license.html) | Komponennya boleh dipakai tanpa biaya |
+| 51 | [Google, ukuran file di Drive](https://support.google.com/drive/answer/37603) | Batas Google Sheets |
+| 52 | [Google, batas waktu Meet](https://support.google.com/meet/answer/7317473) | Batas 60 menit |
+| 53 | [GitHub, Usage-based billing for individuals](https://docs.github.com/en/copilot/concepts/billing/usage-based-billing-for-individuals) | Jatah Copilot kembali penuh setiap tanggal 1 |
+| 54 | [Ollama](https://github.com/ollama/ollama), lisensi MIT | Menjalankan model AI di laptop |
+
 ## Yang diukur sendiri
 
-Angka di bagian "Yang sudah dan belum dicoba" pada [dokumen 01](01-kenapa-proyek-ini.md) berasal dari contoh kecil untuk memeriksa rencana ini. Jumlah baris data contoh di [dokumen 02](02-cara-kerja.md) dan jumlah nilai faktur berkode `CM` di [dokumen 03](03-rencana-kerja.md) juga dihitung sendiri. Contoh itu dijalankan pada 30 Desember 2026 di satu Mac, dengan data buatan dan tanpa asisten AI. Programnya tidak disertakan di sini.
+Angka di bagian "Yang sudah dan belum dicoba" pada [dokumen 01](01-kenapa-proyek-ini.md) berasal dari contoh kecil untuk memeriksa rencana ini. Jumlah baris data contoh di [dokumen 02](02-cara-kerja.md) dan jumlah nilai faktur berkode `CM` di [dokumen 03](03-rencana-kerja.md) juga dihitung sendiri, begitu pula jumlah sel tabel terbesar di [dokumen 09](09-biaya.md). Contoh itu dijalankan pada 30 Desember 2026 di satu Mac, dengan data buatan dan tanpa asisten AI. Programnya tidak disertakan di sini.

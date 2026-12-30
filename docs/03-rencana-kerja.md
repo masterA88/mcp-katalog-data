@@ -11,7 +11,7 @@ Ini pekerjaanmu jika memilih peran penjelasan, soal uji, atau pemasangan.
 | Minggu | Yang kamu kerjakan |
 |---|---|
 | 0 | Memilih peran dan menulis tiga pertanyaan yang ingin kamu ajukan kepada data |
-| 1 | Membuka data contoh di Excel, lalu menulis arti satu tabel. Pada peran pemasangan: mengikuti petunjuk di laptopmu dan mencatat langkah yang gagal |
+| 1 | Membuka data contoh di Google Sheets atau Excel, lalu menulis arti satu tabel. Pada peran pemasangan: mengikuti petunjuk di laptopmu dan mencatat langkah yang gagal |
 | 2 | Menyusun sepuluh soal beserta jawabannya, atau menambah penjelasan |
 | 3 | Mengusulkan penjelasan baru dan memeriksa penjelasan orang lain |
 | 4 | Menilai jawaban asisten AI atas 30 soal. Soalnya dijalankan orang yang sudah memasang programnya |
@@ -51,7 +51,8 @@ Dengan lima orang, setiap orang memegang satu dari lima peran pertama. Dengan de
 - [ ] Bagi peran
 - [ ] Catat laptop dan kemampuan setiap orang
 - [ ] Kumpulkan tiga pertanyaan dari setiap orang, tanpa nama perusahaan
-- [ ] Siapkan salinan data contoh yang bisa dibuka di Excel
+- [ ] Siapkan salinan data contoh yang bisa dibuka di Google Sheets dan Excel
+- [ ] Sepakati [aturan agar tetap gratis](09-biaya.md#aturan-agar-tetap-gratis), dan baca lagi halaman harganya
 
 **Selesai jika** paling sedikit tiga orang siap mengerjakan. Jika kurang, buat paket pertanyaan siap pakai.
 
@@ -89,7 +90,7 @@ Pemasangan mendapat minggu pertama karena sering gagal. Dalam satu penelitian, 4
 
 ### Minggu 4: menguji, versi 0.2
 
-- [ ] Jalankan 30 soal sebelum dan sesudah penjelasan ditambah
+- [ ] Jalankan 30 soal sebelum dan sesudah penjelasan ditambah, dibagi ke semua orang yang sudah memasang programnya
 - [ ] Perbaiki keterangan alat
 - [ ] Catat setiap pemakaian alat
 
@@ -136,4 +137,4 @@ Setiap jawaban diberi satu dari empat nilai: benar, salah, menolak, atau menebak
 
 ## Biaya
 
-Rencana ini tidak membutuhkan layanan berbayar. Jatah gratis aplikasi AI terbatas dan belum diketahui cukup atau tidak untuk 30 soal yang masing-masing diajukan dua kali, ditambah pengulangannya. Jika tidak cukup, ada tiga jalan: soal dikurangi menjadi 12, memakai aplikasi gratis lain, atau menjalankan model AI di laptop yang kuat.
+Proyek ini bisa dikerjakan dengan biaya Rp0. Yang terbatas hanya jatah AI gratis untuk 30 soal uji, yang masing-masing diajukan dua kali. Harga setiap alat, aturan agar tetap gratis, dan langkah jika jatahnya habis ada di [Biaya](09-biaya.md).

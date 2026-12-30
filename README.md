@@ -48,8 +48,8 @@ Semua orang. Tiga peran pertama tidak menuntut kemampuan membuat program.
 
 | Peran | Yang dikerjakan | Yang perlu kamu bisa |
 |---|---|---|
-| Penjelasan dan data | Menulis arti tabel dan kolom dengan bahasa yang mudah dipahami | Membaca tabel seperti di Excel |
-| Soal uji | Menyusun pertanyaan beserta jawaban yang benar untuk menilai asisten AI | Menghitung dari tabel, misalnya di Excel atau Google Sheets |
+| Penjelasan dan data | Menulis arti tabel dan kolom dengan bahasa yang mudah dipahami | Membaca tabel seperti di Google Sheets atau Excel |
+| Soal uji | Menyusun pertanyaan beserta jawaban yang benar untuk menilai asisten AI | Menghitung dari tabel, misalnya di Google Sheets atau Excel |
 | Pemasangan dan petunjuk | Mencoba memasang di Windows atau Mac, lalu menulis petunjuknya | Memasang aplikasi di laptop |
 | Akses | Mengatur agar data hanya bisa dibaca dan tidak bisa diubah | SQL, bahasa untuk bertanya kepada data |
 | *Server* | Membuat program perantaranya | Python, bahasa pemrograman |
@@ -59,8 +59,8 @@ Semua peserta juga bergiliran memeriksa penjelasan yang ditulis orang lain. Tida
 Yang perlu disiapkan:
 
 - **Waktu:** dua malam seminggu, dua jam tiap malam, selama empat sampai enam minggu. Jumlahnya 8 sampai 12 malam. Ikut sebagian juga boleh.
-- **Perangkat:** laptop. Peran penjelasan dan soal uji cukup dengan Excel atau Google Sheets. Memasang programnya hanya perlu dilakukan peran lain, dan jangan di laptop yang menyimpan data penting, misalnya data kantor, pelanggan, atau murid. Mengisi formulir dan memberi masukan bisa dari HP.
-- **Biaya:** tidak ada layanan berbayar di rencana ini.
+- **Perangkat:** laptop. Peran penjelasan dan soal uji cukup dengan Google Sheets, yang gratis, atau Excel. Memasang programnya hanya perlu dilakukan peran lain, dan jangan di laptop yang menyimpan data penting, misalnya data kantor, pelanggan, atau murid. Mengisi formulir dan memberi masukan bisa dari HP.
+- **Biaya:** Rp0. Semua alat wajibnya gratis dan tidak meminta kartu pembayaran. Rinciannya ada di [Biaya](docs/09-biaya.md).
 
 Tiga orang sudah cukup untuk memulai.
 
@@ -104,6 +104,7 @@ Buka jika kamu ingin tahu rinciannya.
 | [06. Tanya jawab](docs/06-tanya-jawab.md) | Pertanyaan yang mungkin kamu punya sebelum ikut | Semua orang |
 | [07. Istilah](docs/07-istilah.md) | Arti istilah | Semua orang |
 | [03. Rencana kerja](docs/03-rencana-kerja.md) | Siapa mengerjakan apa, minggu demi minggu | Semua orang |
+| [09. Biaya](docs/09-biaya.md) | Harga setiap alat, dan aturan agar proyek ini tetap gratis | Semua orang |
 | [05. Keamanan dan data](docs/05-keamanan-dan-data.md) | Cara data, laptop, dan persetujuan dijaga | Semua orang yang ikut |
 | [01. Kenapa proyek ini](docs/01-kenapa-proyek-ini.md) | Pilihan lain yang dibandingkan, dan bukti bahwa caranya berguna | Yang ingin tahu alasannya |
 | [02. Cara kerja](docs/02-cara-kerja.md) | Bagian-bagiannya dan perjalanan satu penjelasan | Yang ingin tahu cara kerjanya |
