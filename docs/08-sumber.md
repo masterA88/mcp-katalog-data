@@ -2,7 +2,7 @@
 
 [Kembali ke halaman depan](../README.md)
 
-Dokumen ini untuk pembaca yang ingin memeriksa asal sebuah angka atau aturan. Nomor sumber di dokumen lain menunjuk ke daftar ini. Halaman-halaman ini dibaca pada 30 Desember 2026, kecuali nomor 27 yang dibaca pada 22 Desember 2026 dan nomor 46 sampai 54 yang dibaca pada 31 Desember 2026. Sebagian besar berbahasa Inggris. Halaman tentang paket gratis dan pengaturan aplikasi sering berubah, jadi periksa lagi sebelum minggu pertama.
+Dokumen ini untuk pembaca yang ingin memeriksa asal sebuah angka atau aturan. Nomor sumber di dokumen lain menunjuk ke daftar ini. Halaman-halaman ini dibaca pada 30 Desember 2026, kecuali nomor 27 yang dibaca pada 22 Desember 2026 dan nomor 46 sampai 56 yang dibaca pada 31 Desember 2026. Sebagian besar berbahasa Inggris. Halaman tentang paket gratis dan pengaturan aplikasi sering berubah, jadi periksa lagi sebelum minggu pertama.
 
 ## Aturan dan standar
 
@@ -21,6 +21,7 @@ Dokumen ini untuk pembaca yang ingin memeriksa asal sebuah angka atau aturan. No
 | 11 | [Coalition for Secure AI, MCP Security](https://www.coalitionforsecureai.org/wp-content/uploads/2026/03/model-context-protocol-security-1.pdf), Januari 2026 | Contoh perintah tersembunyi di tiket bantuan |
 | 12 | [Anthropic, Connector pre-submission checklist](https://claude.com/docs/connectors/building/review-criteria) | Kebiasaan baik untuk nama, tanda, dan keterangan alat |
 | 13 | [OpenSSF, Best Practices, kriteria dasar](https://www.bestpractices.dev/en/criteria/0) | Ciri proyek terbuka yang terawat |
+| 56 | [MCP, rangkaian uji resmi](https://github.com/modelcontextprotocol/conformance) | Tolok ukur resmi untuk bagian umum aturan MCP |
 
 ## GitHub dan aplikasi
 
@@ -70,6 +71,7 @@ Sebagian besar berupa *preprint*, yaitu naskah penelitian yang belum tentu sudah
 | 38 | [BMKG, Ketentuan penggunaan](https://www.bmkg.go.id/ketentuan-penggunaan), 11 Desember 2026 | Syarat memakai data BMKG |
 | 39 | [BPS, WebAPI](https://webapi.bps.go.id/developer/) | Syarat memakai data BPS |
 | 45 | NVD, [CVE-2026-61788](https://nvd.nist.gov/vuln/detail/CVE-2026-61788) dan [CVE-2026-147691](https://nvd.nist.gov/vuln/detail/CVE-2026-147691) | Pengaturan hanya baca di DBHub pernah bisa dilewati |
+| 55 | [KacaSQL](https://github.com/halovina/kacasql) versi 2.0.0 dari Halovina, lisensi MIT | Proyek buatan Indonesia yang paling dekat dengan rencana ini |
 
 ## Harga dan lisensi
 

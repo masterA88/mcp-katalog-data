@@ -75,6 +75,8 @@ Pemasangan mendapat minggu pertama karena sering gagal. Dalam satu penelitian, 4
 - [ ] Pencarian katalog dan pembacaan data yang sebenarnya
 - [ ] Daftar pertanyaan yang belum terjawab
 - [ ] Perintah berbahaya untuk pengujian
+- [ ] Uji otomatis untuk judul, tanda, dan daftar alat
+- [ ] Pelajari cara KacaSQL membatasi akses, sebagai pembanding
 - [ ] Sepuluh soal uji dengan jawaban yang sudah diketahui
 
 **Selesai jika** kesepuluh soal sudah dijalankan satu kali.
@@ -99,13 +101,14 @@ Pemasangan mendapat minggu pertama karena sering gagal. Dalam satu penelitian, 4
 ### Minggu 5: memperluas
 
 - [ ] Paket pertanyaan untuk kekurangan yang paling sering muncul
-- [ ] Pemeriksaan penjelasan yang saling bertentangan
+- [ ] Pemeriksaan penjelasan yang saling bertentangan, atau yang tabelnya sudah berubah
 
 **Selesai jika** daftar pertanyaan yang belum terjawab berkurang dan yang sudah berjalan tidak rusak.
 
 ### Minggu 6: merilis
 
 - [ ] Periksa semua butir di [daftar selesai](04-standar-dan-daftar-selesai.md)
+- [ ] Minta satu orang yang tidak ikut membuat programnya untuk memeriksanya ulang
 - [ ] Demo
 - [ ] Bahas apa yang berjalan baik dan apa yang tidak
 

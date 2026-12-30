@@ -16,10 +16,11 @@ Yang tidak boleh ditulis di repositori ini, termasuk di *issue* dan komentar:
 
 Bagian ini berlaku jika kamu memasang programnya. Menulis penjelasan, menyusun dan menilai soal, serta mengisi formulir tidak memerlukan pemasangan apa pun.
 
-Aplikasi yang dipakai, VS Code, punya asisten AI yang bisa mengubah *file* dan menjalankan perintah di laptop. Dengan setelan bawaannya, aplikasi itu bertanya dulu sebelum tindakan yang belum kamu izinkan, tetapi beberapa perintah tetap bisa berjalan tanpa pertanyaan ([sumber 16](08-sumber.md)). Tiga kebiasaan ini mengurangi risikonya:
+Aplikasi yang dipakai, VS Code, punya asisten AI yang bisa mengubah *file* dan menjalankan perintah di laptop. Dengan setelan bawaannya, aplikasi itu bertanya dulu sebelum tindakan yang belum kamu izinkan, tetapi beberapa perintah tetap bisa berjalan tanpa pertanyaan ([sumber 16](08-sumber.md)). Empat kebiasaan ini mengurangi risikonya:
 
 - Baca pertanyaannya sebelum menekan setuju. Jika tidak paham, tolak.
 - Jangan memilih izin "Allow all".
+- Jangan memilih "Always Allow" untuk *MCP server* buatan orang lain. Isinya bisa berubah setelah kamu menyetujuinya.
 - Pakai laptop yang tidak menyimpan data penting, seperti data pelanggan atau data kantor. Jika tidak ada, pilih peran yang tidak perlu memasang program.
 
 ## Kenapa persetujuan diletakkan di GitHub

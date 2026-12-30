@@ -61,7 +61,7 @@ Daftar pertanyaan yang belum terjawab tetap di laptop dan tidak diunggah karena 
 
 ## Ketika asisten AI tidak tahu
 
-Jawaban yang diharapkan berisi tiga hal: data apa yang tersedia, apa yang kurang, dan tawaran untuk mencatat atau mempelajarinya. Asisten AI tidak boleh menebak dari kolom yang hanya terlihat mirip.
+Jawaban yang diharapkan berisi tiga hal: data apa yang tersedia, apa yang kurang, dan tawaran untuk mencatat atau mempelajarinya. Asisten AI tidak boleh menebak dari kolom yang hanya terlihat mirip. Jawabannya juga membedakan "tidak diperiksa" dari "tidak ditemukan".
 
 Kata-kata di keterangan alat ikut menentukan. Dalam satu pengujian dengan data contoh rumah sakit, empat model AI masing-masing diberi 195 pertanyaan yang memang tidak bisa dijawab, jadi ada 780 percakapan. Satu aturan tambahan di keterangan alat menaikkan penolakan yang tepat dari 375 menjadi 673. Jawaban benar untuk pertanyaan yang bisa dijawab tetap 292 dari 300 ([sumber 29](08-sumber.md)). Pengujian itu kecil: satu *database*, satu kali percobaan untuk setiap pertanyaan, dan tanpa model AI yang paling canggih. Penulisnya satu orang, dan ia sendiri yang menyusun pertanyaan serta aturannya.
 

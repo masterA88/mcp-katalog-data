@@ -74,6 +74,7 @@ Idenya tidak baru. Proyek ini membuat versinya sendiri untuk belajar dan meminja
 
 | Proyek | Yang mirip | Yang berbeda dari rencana ini |
 |---|---|---|
+| KacaSQL, buatan Indonesia ([sumber 55](08-sumber.md)) | Membaca DuckDB dan *database* lain secara hanya baca, dan menampilkan penjelasan tabel dan kolom | Penjelasannya ditulis orang yang memasangnya di *file* pengaturan. Dokumentasinya tidak menyebutkan pengajaran lewat obrolan, persetujuan orang lain, atau daftar pertanyaan yang belum terjawab |
 | ochakai ([sumber 32](08-sumber.md)) | Penjelasan baru berupa draf yang diperiksa orang, dan pertanyaan yang belum terjawab dicatat | Sengaja tidak membaca isi data, dan butuh program *database* terpisah (PostgreSQL) |
 | amnesic ([sumber 33](08-sumber.md)) | Penjelasan disimpan, dan data bisa dibaca | Dokumentasinya tidak menyebutkan langkah persetujuan |
 | nao ([sumber 34](08-sumber.md)) | Perubahan penjelasan disetujui lewat GitHub | Produk yang lebih besar, dan pembacaan datanya tidak ditandai sebagai hanya baca |
@@ -85,5 +86,6 @@ Jika kamu hanya butuh program yang langsung jalan untuk pekerjaan, pakai yang su
 ## Kapan rencana ini sebaiknya diganti
 
 - Jika hanya satu atau dua orang yang bertahan, buat paket pertanyaan siap pakai (pilihan 2).
+- Jika waktunya sempit, KacaSQL mungkin bisa dijadikan dasar, lalu kelompok hanya membuat bagian mengajari dan menyetujui. Cara ini belum dicoba.
 - Jika kelompok ingin membuat sesuatu untuk masyarakat, ambil harga pangan dari pilihan 4 setelah menanyakan syarat pemakaian datanya kepada Bank Indonesia.
 - Jika sebagian besar peserta sudah mengelola data yang diperbarui otomatis, pilihan 3 menjadi masuk akal.
