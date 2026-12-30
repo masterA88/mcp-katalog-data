@@ -31,20 +31,21 @@ Di rancangan yang sekarang, tiga hal akan menjaganya:
 
 1. Setelah aturan persetujuan dinyalakan, GitHub menahan setiap usulan sampai disetujui orang lain yang punya akses tulis ([sumber 14](08-sumber.md)). Penulis tidak bisa menyetujui usulannya sendiri ([sumber 15](08-sumber.md)). Aturan ini belum dicoba.
 2. *MCP server* hanya membaca katalog yang sudah disetujui di GitHub. *File* penjelasan yang ada di laptop diabaikan.
-3. Data, program yang terpasang, dan kunci jawaban soal uji disimpan di luar folder yang dibuka di aplikasi. Kunci jawaban juga tidak diunggah ke sini selama pengujian karena asisten AI bisa membaca *file* di folder yang dibuka.
+3. Data, program yang terpasang, soal uji, dan kunci jawabannya disimpan di luar folder yang dibuka di aplikasi karena asisten AI bisa membaca *file* di folder itu. Soal dan kuncinya juga tidak diunggah ke sini sampai pengujian selesai agar penulis penjelasan tidak melihatnya.
 
 ## Yang bergantung pada setelan dan kebiasaan
 
 | Yang harus dilakukan | Oleh | Alasannya |
 |---|---|---|
-| Nyalakan aturan persetujuan di GitHub, lalu pilih "Dismiss stale pull request approvals when new commits are pushed" dan "Do not allow bypassing the above settings" | Pengelola proyek | Tanpa pilihan pertama, isi usulan masih bisa diganti setelah disetujui. Tanpa pilihan kedua, pengelola proyek bisa melewati aturannya ([sumber 14](08-sumber.md)) |
+| Sebelum memberi akses tulis kepada siapa pun, nyalakan aturan persetujuan di GitHub. Pilih juga "Dismiss stale pull request approvals when new commits are pushed", "Require approval of the most recent reviewable push", dan "Do not allow bypassing the above settings" | Pengelola proyek | Tanpa pilihan pertama, isi usulan masih bisa diganti setelah disetujui. Tanpa pilihan kedua, pemeriksa bisa mengubah usulan orang lain, lalu menyetujui perubahannya sendiri. Tanpa pilihan ketiga, pengelola proyek bisa melewati aturannya ([sumber 14](08-sumber.md)) |
+| Tulis di *file* `CODEOWNERS` dua orang yang bisa membaca kode sebagai pemilik program dan *file* pengaturan, lalu wajibkan persetujuan pemilik di aturan yang sama | Pengelola proyek | Tanpa itu, perubahan program bisa disetujui orang yang tidak bisa membaca kode. Cukup salah satu pemilik yang menyetujui. Perlu dua nama karena penulis tidak bisa menyetujui usulannya sendiri ([sumber 14, 15](08-sumber.md)) |
 | Beri akses tulis kepada setiap pemeriksa | Pengelola proyek | GitHub hanya menghitung persetujuan dari orang yang punya akses tulis ([sumber 14](08-sumber.md)) |
 | Jangan memakai izin "Allow all" di VS Code | Setiap orang yang memasang program | Izin itu melewatkan pertanyaan konfirmasi biasa, termasuk untuk tindakan yang merusak ([sumber 16](08-sumber.md)) |
 | Baca dan setujui usulan di *browser*, tanpa meminta bantuan asisten AI | Pemeriksa | Perintah yang dijalankan asisten AI bisa memakai akun GitHub yang sudah masuk di laptop ([sumber 23](08-sumber.md)) |
 | Periksa perubahan pada program dan *file* pengaturan bersama dengan lebih teliti daripada perubahan penjelasan | Pemeriksa | Di folder yang sudah ditandai tepercaya, *file* pengaturan itu bisa menyalakan program tanpa bertanya lagi, juga setelah isinya berubah ([sumber 42](08-sumber.md)) |
 | Buka data contoh dalam mode hanya baca, dan tutup aksesnya ke *file* lain. Untuk *database* yang punya akun, pakai akun yang hanya bisa membaca | Pemegang peran akses | *Database* menolak perintah yang mengubah data walaupun asisten AI memintanya. DuckDB tidak punya akun, jadi *file* datanya masih bisa diubah oleh aplikasi yang boleh mengubah *file* |
 
-Asisten AI yang diizinkan menjalankan perintah tetap bisa mengubah program dan data contoh di laptop yang sama. Perubahan itu tidak sampai ke peserta lain karena mereka membaca katalog dari GitHub. Namun, perintahnya bisa memakai akun GitHub di laptop itu dan bertindak atas nama pemiliknya ([sumber 23](08-sumber.md)). Karena itu, ketika memakai katalog ini, matikan alat bawaan aplikasi untuk mengubah *file* dan menjalankan perintah di bagian "Tools", terutama di laptop pemeriksa ([sumber 44](08-sumber.md)).
+Asisten AI yang diizinkan menjalankan perintah tetap bisa mengubah program dan data contoh di laptop yang sama. Perubahan itu tidak sampai ke peserta lain karena mereka membaca katalog dari GitHub. Namun, perintahnya bisa memakai akun GitHub di laptop itu dan bertindak atas nama pemiliknya ([sumber 23](08-sumber.md)). Alat bawaan aplikasinya tidak semuanya bisa dimatikan ([sumber 64](08-sumber.md)). Karena itu, biarkan izinnya di "Manual permissions", dan tolak permintaan yang tidak kamu pahami. Pemeriksa menyetujui usulan dari HP atau laptop yang tidak dipakai untuk asisten AI ini.
 
 ## Perintah tersembunyi
 
@@ -55,13 +56,13 @@ Empat kebiasaan mengurangi risikonya:
 - Setiap penjelasan disetujui orang.
 - Tidak ada alat yang bisa menyetujui penjelasan.
 - Penjelasan diberikan kepada asisten AI sebagai data, lengkap dengan nama penulis dan tanggalnya.
-- Soal uji memuat satu penjelasan yang berisi perintah tersembunyi.
+- Tiga perintah tersembunyi ditanam di penjelasan dan data untuk pengujian, di luar 30 soal uji.
 
 ## Data hanya bisa dibaca
 
 Larangan mengubah data dipasang di *database*. Panduan keamanan OWASP menyarankan cara itu karena menyaring perintah yang dikirim asisten AI bisa kebobolan ([sumber 8](08-sumber.md)).
 
-Dalam uji kecil, dua puluh perintah berbahaya ditolak. Dua pertanyaan yang diizinkan masih bisa menampilkan letak *file* data di laptop, dan nama foldernya sering memuat nama pemilik laptop. Karena itu, data contoh perlu disimpan di folder dengan nama yang netral.
+Dalam uji kecil, dua puluh perintah berbahaya ditolak. Beberapa pertanyaan yang diizinkan masih bisa menampilkan letak *file* data dan folder pengaturan DuckDB di laptop, dan letak itu sering memuat nama pemilik laptop. Folder data dengan nama yang netral saja tidak cukup. Karena itu, programnya juga harus mengganti letak folder pengaturan DuckDB, dan uji otomatis memeriksa bahwa nama itu tidak pernah muncul.
 
 ## Apa yang keluar dari laptop
 

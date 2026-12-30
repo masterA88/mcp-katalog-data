@@ -2,7 +2,7 @@
 
 [Kembali ke halaman depan](../README.md)
 
-Dokumen ini untuk pembaca yang ingin memeriksa asal sebuah angka atau aturan. Nomor sumber di dokumen lain menunjuk ke daftar ini. Halaman-halaman ini dibaca pada 30 Desember 2026, kecuali nomor 27 yang dibaca pada 22 Desember 2026 dan nomor 46 sampai 56 yang dibaca pada 31 Desember 2026. Sebagian besar berbahasa Inggris. Halaman tentang paket gratis dan pengaturan aplikasi sering berubah, jadi periksa lagi sebelum minggu pertama.
+Dokumen ini untuk pembaca yang ingin memeriksa asal sebuah angka atau aturan. Nomor sumber di dokumen lain menunjuk ke daftar ini. Halaman-halaman ini dibaca pada 30 Desember 2026, kecuali nomor 27 yang dibaca pada 22 Desember 2026 dan nomor 46 sampai 66 yang dibaca pada 31 Desember 2026. Sebagian besar berbahasa Inggris. Halaman tentang paket gratis dan pengaturan aplikasi sering berubah, jadi periksa lagi sebelum minggu pertama.
 
 ## Aturan dan standar
 
@@ -22,6 +22,7 @@ Dokumen ini untuk pembaca yang ingin memeriksa asal sebuah angka atau aturan. No
 | 12 | [Anthropic, Connector pre-submission checklist](https://claude.com/docs/connectors/building/review-criteria) | Kebiasaan baik untuk nama, tanda, dan keterangan alat |
 | 13 | [OpenSSF, Best Practices, kriteria dasar](https://www.bestpractices.dev/en/criteria/0) | Ciri proyek terbuka yang terawat |
 | 56 | [MCP, rangkaian uji resmi](https://github.com/modelcontextprotocol/conformance) | Tolok ukur resmi untuk bagian umum aturan MCP |
+| 61 | [Microsoft, MCP server certification](https://learn.microsoft.com/en-us/mcp-servers/mcp-certification) | Program sertifikasi untuk masuk ke produk Microsoft |
 
 ## GitHub dan aplikasi
 
@@ -41,7 +42,15 @@ Dokumen ini untuk pembaca yang ingin memeriksa asal sebuah angka atau aturan. No
 | 41 | [GitHub, Managing GitHub Copilot policies as an individual subscriber](https://docs.github.com/en/copilot/how-tos/manage-your-account/manage-policies) | Cara mematikan izin pelatihan AI |
 | 42 | [VS Code, Manage and troubleshoot MCP servers](https://code.visualstudio.com/docs/agents/run/manage-mcp-servers) | *File* pengaturan bersama bisa menyalakan program tanpa bertanya lagi |
 | 43 | [VS Code, MCP configuration reference](https://code.visualstudio.com/docs/agents/reference/mcp-configuration) | *File* pengaturan yang dipakai bersama |
-| 44 | [VS Code, Use tools with agents](https://code.visualstudio.com/docs/agents/run/tools) | Cara mematikan alat bawaan aplikasi |
+| 44 | [VS Code, Use tools with agents](https://code.visualstudio.com/docs/agents/run/tools) | Bacaan tambahan tentang alat bawaan aplikasi |
+| 57 | [GitHub, Getting started with a Copilot plan](https://docs.github.com/en/copilot/how-tos/manage-your-account/get-started-with-a-copilot-plan) | Tawaran paket berbayar ketika jatah habis |
+| 58 | [GitHub and Trade Controls](https://docs.github.com/en/site-policy/other-site-policies/github-and-trade-controls) | Negara yang tidak boleh memakai Copilot |
+| 59 | [VS Code, Optimize AI credit usage](https://code.visualstudio.com/docs/agents/guides/optimize-usage) | Cara melihat kredit dan persentase jatah yang terpakai |
+| 62 | [GitHub, Blocking command line pushes that expose your personal email address](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/blocking-command-line-pushes-that-expose-your-personal-email-address) | Menjaga alamat *email* ketika mengirim dari laptop |
+| 63 | [GitHub, Dependabot alerts](https://docs.github.com/en/code-security/concepts/supply-chain-security/about-dependabot-alerts) | Peringatan untuk komponen yang punya celah keamanan |
+| 64 | [VS Code, Security](https://code.visualstudio.com/docs/agents/run/security) | Tidak semua alat bawaan aplikasi bisa dimatikan |
+| 65 | [GitHub, Secret scanning](https://docs.github.com/en/code-security/concepts/secret-security/about-secret-scanning) | Pencarian kata sandi dan kunci secara otomatis |
+| 66 | [GitHub, GitHub Codespaces billing](https://docs.github.com/en/billing/concepts/product-billing/github-codespaces) | Pemakaian Codespaces di atas jatah gratis ditagih |
 
 ## Penelitian dan pengujian orang lain
 
@@ -57,6 +66,7 @@ Sebagian besar berupa *preprint*, yaitu naskah penelitian yang belum tentu sudah
 | 29 | [When the database cannot answer](https://zenodo.org/records/25333637), Desember 2026. Satu penulis | Aturan di keterangan alat menaikkan penolakan yang tepat |
 | 30 | [From SQL Generation to Tool Selection](https://arxiv.org/abs/2608.22063), Agustus 2026. Satu penulis | Paket pertanyaan siap pakai untuk model kecil |
 | 31 | [What a Random Draw from the MCP Registry Contains](https://arxiv.org/abs/2609.10962), September 2026. Satu penulis | Banyak program sejenis yang gagal menyala |
+| 60 | [Did My Change Break the Agent?](https://arxiv.org/abs/2612.45641), Desember 2026. Baru abstraknya yang dibaca. Selisih 2 poin sudah dihitung sebagai pengaruh | Perbandingan sekali sebelum dan sekali sesudah sering keliru |
 
 ## Proyek serupa dan data
 
@@ -81,7 +91,7 @@ Sebagian besar berupa *preprint*, yaitu naskah penelitian yang belum tentu sudah
 | 47 | GitHub: [Choosing the runner for a job](https://docs.github.com/en/actions/how-tos/write-workflows/choose-where-workflows-run/choose-the-runner-for-a-job) dan [GitHub Actions billing](https://docs.github.com/en/billing/concepts/product-billing/github-actions) | Mesin uji standar gratis di repositori terbuka, dan mesin yang lebih besar ditagih |
 | 48 | [VS Code, FAQ](https://code.visualstudio.com/docs/supporting/faq) | VS Code gratis |
 | 49 | [GitHub, Copilot plans and pricing](https://github.com/features/copilot/plans) | Paket gratis tanpa kartu pembayaran dan tanpa pembelian kredit tambahan |
-| 50 | Lisensi [SDK MCP](https://github.com/modelcontextprotocol/python-sdk/blob/main/LICENSE), [DuckDB](https://github.com/duckdb/duckdb/blob/main/LICENSE), [Inspector](https://github.com/modelcontextprotocol/inspector/blob/main/LICENSE), [uv](https://github.com/astral-sh/uv/blob/main/LICENSE-MIT), dan [Python](https://docs.python.org/3/license.html) | Komponennya boleh dipakai tanpa biaya |
+| 50 | Lisensi [SDK MCP](https://github.com/modelcontextprotocol/python-sdk/blob/main/LICENSE), [DuckDB](https://github.com/duckdb/duckdb/blob/main/LICENSE), [Inspector](https://github.com/modelcontextprotocol/inspector/blob/main/LICENSE), [uv](https://github.com/astral-sh/uv/blob/main/LICENSE-MIT), [Git](https://git-scm.com/about/free-and-open-source), [Node.js](https://github.com/nodejs/node/blob/main/LICENSE), dan [Python](https://docs.python.org/3/license.html) | Komponennya boleh dipakai tanpa biaya |
 | 51 | [Google, ukuran file di Drive](https://support.google.com/drive/answer/37603) | Batas Google Sheets |
 | 52 | [Google, batas waktu Meet](https://support.google.com/meet/answer/7317473) | Batas 60 menit |
 | 53 | [GitHub, Usage-based billing for individuals](https://docs.github.com/en/copilot/concepts/billing/usage-based-billing-for-individuals) | Jatah Copilot kembali penuh setiap tanggal 1 |
@@ -89,4 +99,4 @@ Sebagian besar berupa *preprint*, yaitu naskah penelitian yang belum tentu sudah
 
 ## Yang diukur sendiri
 
-Angka di bagian "Yang sudah dan belum dicoba" pada [dokumen 01](01-kenapa-proyek-ini.md) berasal dari contoh kecil untuk memeriksa rencana ini. Jumlah baris data contoh di [dokumen 02](02-cara-kerja.md) dan jumlah nilai faktur berkode `CM` di [dokumen 03](03-rencana-kerja.md) juga dihitung sendiri, begitu pula jumlah sel tabel terbesar di [dokumen 09](09-biaya.md). Contoh itu dijalankan pada 30 Desember 2026 di satu Mac, dengan data buatan dan tanpa asisten AI. Programnya tidak disertakan di sini.
+Angka di bagian "Yang sudah dan belum dicoba" pada [dokumen 01](01-kenapa-proyek-ini.md) berasal dari contoh kecil untuk memeriksa rencana ini. Jumlah baris data contoh di [dokumen 02](02-cara-kerja.md) dan jumlah nilai faktur berkode `CM` di [dokumen 03](03-rencana-kerja.md) juga dihitung sendiri, begitu pula jumlah sel tabel terbesar di [dokumen 09](09-biaya.md). Dua hitungan tentang 26 nama di [dokumen 04](04-standar-dan-daftar-selesai.md) berasal dari peninjauan sendiri atas halaman, kode, dan alamat yang terbuka untuk umum. Angka 94 dan 72 dari 100 tentang pengujian di [dokumen 03](03-rencana-kerja.md) berasal dari simulasi komputer dengan angka buatan, bukan dari asisten AI sungguhan. Contoh itu dijalankan pada 30 Desember 2026 di satu Mac, dengan data buatan dan tanpa asisten AI. Programnya tidak disertakan di sini.

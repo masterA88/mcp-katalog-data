@@ -2,7 +2,7 @@
 
 Proyek bersama study club untuk membuat katalog berisi arti data agar asisten AI bisa menjawab pertanyaan tentang data tanpa menebak.
 
-> **Status per 30 Desember 2026: rencana.** Belum ada program yang bisa dipasang. Semua isi di sini masih usulan, dan keputusan akhirnya diambil bersama pada pertemuan pertama.
+> **Status per 31 Desember 2026: rencana.** Belum ada program yang bisa dipasang. Semua isi di sini masih usulan, dan keputusan akhirnya diambil bersama pada pertemuan pertama.
 
 Penulis: Hilmi, https://master-hilmi.vercel.app/
 
@@ -49,18 +49,18 @@ Semua orang. Tiga peran pertama tidak menuntut kemampuan membuat program.
 | Peran | Yang dikerjakan | Yang perlu kamu bisa |
 |---|---|---|
 | Penjelasan dan data | Menulis arti tabel dan kolom dengan bahasa yang mudah dipahami | Membaca tabel seperti di Google Sheets atau Excel |
-| Soal uji | Menyusun pertanyaan beserta jawaban yang benar untuk menilai asisten AI | Menghitung dari tabel, misalnya di Google Sheets atau Excel |
+| Soal uji | Menyusun pertanyaan beserta jawaban yang benar untuk menilai asisten AI | Menghitung dari tabel, misalnya di Google Sheets atau Excel. Di kelompok tiga orang, peran ini juga memasang aplikasinya |
 | Pemasangan dan petunjuk | Mencoba memasang di Windows atau Mac, lalu menulis petunjuknya | Memasang aplikasi di laptop |
 | Akses | Mengatur agar data hanya bisa dibaca dan tidak bisa diubah | SQL, bahasa untuk bertanya kepada data |
 | *Server* | Membuat program perantaranya | Python, bahasa pemrograman |
 
-Semua peserta juga bergiliran memeriksa penjelasan yang ditulis orang lain. Tidak ada orang yang memeriksa tulisannya sendiri.
+Semua peserta juga bergiliran memeriksa penjelasan yang ditulis orang lain. Tidak ada orang yang memeriksa tulisannya sendiri, dan penulis soal uji baru ikut memeriksa setelah semua soalnya selesai.
 
 Yang perlu disiapkan:
 
-- **Waktu:** dua malam seminggu, dua jam tiap malam, selama empat sampai enam minggu. Jumlahnya 8 sampai 12 malam. Ikut sebagian juga boleh.
+- **Waktu:** dua malam seminggu, dua jam tiap malam, selama empat sampai enam minggu, ditambah satu malam pembuka. Jumlahnya 9 sampai 13 malam. Ikut sebagian juga boleh.
 - **Perangkat:** laptop. Peran penjelasan dan soal uji cukup dengan Google Sheets, yang gratis, atau Excel. Memasang programnya hanya perlu dilakukan peran lain, dan jangan di laptop yang menyimpan data penting, misalnya data kantor, pelanggan, atau murid. Mengisi formulir dan memberi masukan bisa dari HP.
-- **Biaya:** Rp0. Semua alat wajibnya gratis dan tidak meminta kartu pembayaran. Rinciannya ada di [Biaya](docs/09-biaya.md).
+- **Biaya:** Rp0 untuk semua alat wajibnya, dan tidak ada yang meminta kartu pembayaran. Internetnya memakai kuota masing-masing. Rinciannya ada di [Biaya](docs/09-biaya.md).
 
 Tiga orang sudah cukup untuk memulai.
 

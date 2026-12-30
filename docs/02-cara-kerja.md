@@ -42,7 +42,7 @@ Nama-nama ini dipakai oleh asisten AI. Kamu tidak perlu mengetik atau menghafaln
 3. Orang yang tahu menjawab di obrolan: "R2 artinya retur sudah diterima gudang." Asisten AI memanggil `propose_note`, dan penjelasan itu tersimpan sebagai draf di laptop orang tersebut.
 4. Orang itu mengirim drafnya ke GitHub sebagai usulan perubahan (*pull request*), dengan skrip yang akan disediakan. Draf yang tidak dikirim tetap tinggal di laptopnya. Orang yang tidak memasang program bisa menulis usulannya langsung di halaman web GitHub.
 5. Pemeriksa minggu itu membaca usulan tersebut, mencocokkannya dengan data dan penjelasan lama, lalu menyetujui atau menolaknya dengan alasan. Pemeriksa tidak boleh orang yang menulis usulan itu.
-6. *MCP server* mengunduh katalog yang sudah disetujui setiap kali dibuka. Obrolan berikutnya bisa membaca penjelasan baru itu, dan programnya tidak berubah. Jika tidak ada internet, ia memberi tahu bahwa belum ada penjelasan yang bisa dibaca.
+6. Ketika alatnya dipakai, *MCP server* memeriksa apakah ada katalog yang lebih baru di GitHub, lalu mengunduhnya. Obrolan berikutnya bisa membaca penjelasan baru itu setelah beberapa menit, dan programnya tidak berubah. Jika internet terputus, ia memakai katalog yang sudah dibaca sejak programnya dibuka dan menyebutkan waktunya. Jika belum ada yang dibaca, ia memberi tahu bahwa belum ada penjelasan yang bisa dipakai. Katalog itu tidak disimpan sebagai *file* di laptop karena *file* seperti itu bisa dipalsukan.
 
 Satu penjelasan disimpan sebagai satu *file* teks kecil seperti di bawah ini. Untuk menulis penjelasan baru di GitHub, kamu cukup menyalin contoh yang sudah ada, lalu mengganti isinya. Petunjuk langkah demi langkahnya ditulis sebelum minggu ke-3, dan nama bagiannya masih bisa berubah.
 
@@ -51,11 +51,10 @@ database: retur
 bagian: retur.sts
 penjelasan: R2 artinya retur sudah diterima gudang.
 ditulis_oleh: anggota-1
-disetujui_oleh: anggota-2
 tanggal: 2027-01-20
 ```
 
-Bagian `disetujui_oleh` diisi dari catatan persetujuan di GitHub, bukan oleh penulisnya.
+Nama pemeriksanya tidak ditulis di *file* itu. GitHub sudah mencatat siapa yang menyetujui dan kapan di halaman usulannya.
 
 Daftar pertanyaan yang belum terjawab tetap di laptop dan tidak diunggah karena berisi kata-kata orang yang bertanya. Seminggu sekali, setiap orang memilih beberapa pertanyaan dari daftarnya sendiri, membersihkan isinya, lalu menuliskannya di GitHub untuk dipilih bersama.
 

@@ -12,7 +12,7 @@ Kamu belajar cara asisten AI bekerja dengan data dan cara menulis penjelasan yan
 
 ### Apakah harus membayar?
 
-Tidak. Semua alat wajibnya gratis dan tidak meminta kartu pembayaran. Jatah AI gratisnya terbatas. Jika habis, pengujiannya menunggu, dan tidak ada tagihan yang muncul. Rinciannya ada di [Biaya](09-biaya.md).
+Tidak. Semua alat wajibnya gratis dan tidak meminta kartu pembayaran. Jatah AI gratisnya terbatas. Jika habis, pengujiannya menunggu. Tidak ada tagihan yang muncul selama kamu mengikuti [aturan agar tetap gratis](09-biaya.md#aturan-agar-tetap-gratis).
 
 ### Cukup dengan HP, atau harus laptop?
 
@@ -44,7 +44,7 @@ Tidak di sini. Jika kelak kamu ingin memakainya di kantor, minta izin dulu, pasa
 
 ### Aplikasi AI apa yang dipakai?
 
-Pilihan pertamanya VS Code dengan GitHub Copilot versi gratis, yang sudah mendukung MCP ([sumber 17](08-sumber.md)). Satu *file* pengaturannya bisa dipakai bersama ([sumber 43](08-sumber.md)). Claude Desktop versi gratis menjadi pilihan kedua ([sumber 21](08-sumber.md)). Jika kamu punya akun ChatGPT gratis, akun itu bisa dipakai di Codex, aplikasi lain dari OpenAI ([sumber 22](08-sumber.md)). Ketiganya punya batas pemakaian, dan ketersediaan Copilot versi gratis di Indonesia belum dipastikan.
+Pilihan pertamanya VS Code dengan GitHub Copilot versi gratis, yang sudah mendukung MCP ([sumber 17](08-sumber.md)). Satu *file* pengaturannya bisa dipakai bersama ([sumber 43](08-sumber.md)). Claude Desktop versi gratis menjadi pilihan kedua ([sumber 21](08-sumber.md)). Jika kamu punya akun ChatGPT gratis, akun itu bisa dipakai di Codex, aplikasi lain dari OpenAI ([sumber 22](08-sumber.md)). Ketiganya punya batas pemakaian. Indonesia tidak termasuk daftar negara yang tidak boleh memakai Copilot ([sumber 58](08-sumber.md)), tetapi pendaftarannya dari Indonesia belum dicoba.
 
 ### Kantor saya memakai ClickHouse, BigQuery, atau *database* lain. Kenapa di sini DuckDB?
 
