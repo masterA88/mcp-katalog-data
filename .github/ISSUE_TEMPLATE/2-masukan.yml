@@ -1,0 +1,26 @@
+name: Masukan untuk rencana
+description: Ada bagian yang tidak jelas, keliru, atau kurang? Beri tahu di sini.
+title: "Masukan: "
+labels: ["masukan"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Bagian yang membingungkan kamu mungkin juga membingungkan orang lain, jadi pertanyaan sederhana pun berguna. Tulisan di sini **bisa dibaca semua orang**, jadi jangan menulis nama kantor, angka asli, atau data orang.
+  - type: input
+    id: bagian
+    attributes:
+      label: Bagian mana?
+      placeholder: Misalnya halaman depan, bagian "Rencana singkat"
+    validations:
+      required: true
+  - type: textarea
+    id: isi
+    attributes:
+      label: Apa yang tidak jelas, keliru, atau kurang?
+    validations:
+      required: true
+  - type: textarea
+    id: usul
+    attributes:
+      label: Usulanmu, jika ada

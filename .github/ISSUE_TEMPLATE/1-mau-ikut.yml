@@ -1,0 +1,59 @@
+name: Saya mau ikut
+description: Daftar untuk ikut mengerjakan proyek ini. Tidak harus bisa membuat program.
+title: "Mau ikut: "
+labels: ["mau ikut"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Terima kasih sudah tertarik. Jawabanmu dan nama akunmu di sini **bisa dibaca semua orang**. Jangan menulis nama kantor, nama tabel di kantor, angka asli, atau data orang.
+  - type: checkboxes
+    id: peran
+    attributes:
+      label: Kamu lebih suka mengerjakan apa?
+      description: Boleh memilih lebih dari satu.
+      options:
+        - label: Menulis penjelasan data
+        - label: Menyusun soal uji
+        - label: Mencoba pemasangan dan menulis petunjuk
+        - label: Mengatur agar data hanya bisa dibaca (perlu bisa SQL)
+        - label: Membuat program (perlu bisa Python)
+        - label: Belum tahu, bantu saya memilih
+  - type: dropdown
+    id: laptop
+    attributes:
+      label: Laptop apa yang kamu pakai?
+      options:
+        - Windows
+        - Mac
+        - Linux
+        - Lainnya atau belum punya
+    validations:
+      required: true
+  - type: dropdown
+    id: waktu
+    attributes:
+      label: Berapa malam seminggu yang bisa kamu sediakan?
+      description: Rencananya dua malam seminggu, dua jam tiap malam. Ikut sebagian juga boleh.
+      options:
+        - Dua malam atau lebih
+        - Satu malam
+        - Tidak tentu
+    validations:
+      required: true
+  - type: textarea
+    id: pertanyaan
+    attributes:
+      label: Pertanyaan apa yang ingin kamu ajukan kepada data?
+      description: Sampai tiga pertanyaan umum, tanpa nama perusahaan. Boleh dikosongkan dulu dan dibawa ke pertemuan pertama.
+      placeholder: |
+        1. Produk apa yang paling sering dikembalikan pembeli?
+        2.
+        3.
+  - type: checkboxes
+    id: aman
+    attributes:
+      label: Sebelum mengirim
+      options:
+        - label: Saya sudah memastikan tidak ada nama kantor, data asli, atau data orang di jawaban ini.
+          required: true
